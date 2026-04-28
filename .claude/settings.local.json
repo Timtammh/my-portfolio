@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@14 *)",
+      "Bash(cp -r /Users/tammanho/my-portfolio-app/. /Users/tammanho/my-portfolio/)",
+      "Bash(rm -rf /Users/tammanho/my-portfolio-app)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(node *)"
+    ]
+  }
+}

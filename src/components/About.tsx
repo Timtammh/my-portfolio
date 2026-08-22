@@ -10,6 +10,7 @@ import {
   SiCss,
   SiJavascript,
   SiClaude,
+  SiReact,
 } from "react-icons/si";
 import {
   TbBrandAdobePhotoshop,
@@ -17,12 +18,15 @@ import {
   TbBrandAdobeIndesign,
   TbBrandAdobeXd,
   TbBrandAdobe,
+  TbBinaryTree2,
 } from "react-icons/tb";
 
 const skills = [
   { name: "HTML",        icon: SiHtml5,                color: "#E44D26" },
   { name: "CSS",         icon: SiCss,                  color: "#1572B6" },
   { name: "JavaScript",  icon: SiJavascript,           color: "#F7DF1E" },
+  { name: "React",       icon: SiReact,                color: "#61DAFB" },
+  { name: "DOM",         icon: TbBinaryTree2,          color: "#8A8A8A" },
   { name: "Figma",       icon: SiFigma,                color: "#F24E1E" },
   { name: "Adobe XD",    icon: TbBrandAdobeXd,         color: "#FF61F6" },
   { name: "Photoshop",   icon: TbBrandAdobePhotoshop,  color: "#31A8FF" },
@@ -35,7 +39,7 @@ const skills = [
 ];
 
 const experience = [
-  { period: "2022 – 2025", company: "Samson Label Industrial Limited", role: "Senior Designer & Website Developer" },
+  { period: "2022 – 2026", company: "Samson Label Industrial Limited", role: "Senior Designer & Website Developer" },
   { period: "2018 – 2021", company: "Vaste Studio Limited",            role: "Senior Designer & Website Developer" },
   { period: "2014 – 2018", company: "Hoi Tin Tong",                    role: "Senior Designer & Commerce Business Analyst" },
   { period: "2012 – 2014", company: "D.M.P",                           role: "Designer & UI/UX Designer" },

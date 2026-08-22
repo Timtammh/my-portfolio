@@ -99,7 +99,7 @@ export default function Hero() {
             variants={item}
             className="text-xs tracking-[0.3em] uppercase text-neutral-400 mb-6"
           >
-            Senior Designer &amp; Full-Stack Developer
+            Frontend Developer &amp; Senior Designer
           </motion.p>
 
           <motion.h1
@@ -111,7 +111,7 @@ export default function Hero() {
 
           <motion.p
             variants={item}
-            className="text-lg md:text-xl text-neutral-500 max-w-xl mx-auto leading-relaxed font-light"
+            className="text-sm md:text-sm text-neutral-500 max-w-xl mx-auto leading-relaxed font-light"
           >
             10+ years shaping brands, interfaces, and digital products. Design-driven. Detail-obsessed.
           </motion.p>

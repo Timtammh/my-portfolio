@@ -48,7 +48,7 @@ export default function Projects() {
   const inView = useInView(ref, { once: true, margin: "-100px" });
 
   return (
-    <section id="projects" className="py-32 px-8 border-t border-neutral-200">
+    <section id="projects" className="pt-32 pb-16 px-8 border-t border-neutral-200">
       <motion.div
         ref={ref}
         initial="hidden"
